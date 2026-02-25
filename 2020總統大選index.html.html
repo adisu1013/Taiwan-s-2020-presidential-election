@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2020 台灣總統大選回顧與背景</title>
+    <style>
+        :root {
+            --dpp-green: #1b9431;
+            --kmt-blue: #000095;
+            --pfp-orange: #f29600;
+            --bg-light: #f4f7f6;
+            --text-dark: #333;
+            --accent-color: #2c3e50;
+        }
+
+        body {
+            font-family: "Microsoft JhengHei", Arial, sans-serif;
+            margin: 0;
+            line-height: 1.8; /* 增加行距 */
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+            font-size: 1.05rem; /* 調整基礎字體大小 */
+        }
+
+        /* Hero Section */
+        header {
+            background: linear-gradient(135deg, #2c3e50, #000);
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 3.5rem; /* 標題字體更大 */
+            margin-bottom: 15px;
+            letter-spacing: 1px;
+        }
+
+        header p {
+            font-size: 1.4rem; /* 副標題字體更大 */
+            opacity: 0.9;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: -60px auto 50px; /* 稍微上移，與 header 重疊 */
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.15); /* 更明顯的陰影 */
+        }
+
+        h2 {
+            border-left: 6px solid var(--accent-color);
+            padding-left: 18px;
+            margin-top: 50px;
+            margin-bottom: 25px;
+            font-size: 2rem;
+            color: var(--accent-color);
+        }
+
+        h3 {
+            font-size: 1.6rem;
+            color: #444;
+            margin-top: 35px;
+            border-bottom: 1px dashed #eee;
+            padding-bottom: 10px;
+        }
+
+        /* Result Cards */
+        .results-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        .card {
+            padding: 30px;
+            border-radius: 12px;
+            color: white;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 25px rgba(0,0,0,0.2);
+        }
+
+        .dpp { background-color: var(--dpp-green); }
+        .kmt { background-color: var(--kmt-blue); }
+        .pfp { background-color: var(--pfp-orange); }
+
+        .card h3 { margin-top: 0; font-size: 1.8rem; border-bottom: none; padding-bottom: 0;}
+        .votes { font-size: 2.5rem; font-weight: bold; margin: 15px 0; }
+        .percentage { font-size: 1.3rem; opacity: 0.95; }
+        .party-name { font-size: 1.1rem; opacity: 0.8; margin-top: 10px; }
+
+        /* General Section Styling */
+        section p {
+            margin-bottom: 1.2em;
+        }
+
+        section ul {
+            padding-left: 25px;
+            list-style-type: square;
+        }
+
+        section ul li {
+            margin-bottom: 10px;
+        }
+
+        /* Image Styling */
+        .content-image {
+            max-width: 100%;
+            height: auto;
+            border-radius: 10px;
+            margin: 30px 0;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+        }
+
+        /* Info Box */
+        .info-box {
+            background: #e9ecef;
+            padding: 25px;
+            border-radius: 10px;
+            margin-top: 40px;
+            border-left: 5px solid #6c757d;
+        }
+
+        .info-box h3 {
+            color: var(--accent-color);
+            border-bottom: none;
+            padding-bottom: 0;
+            margin-top: 0;
+            font-size: 1.4rem;
+        }
+
+        footer {
+            text-align: center;
+            padding: 50px;
+            font-size: 0.95rem;
+            color: #777;
+            background-color: #f0f3f6;
+            margin-top: 50px;
+        }
+
+        @media (max-width: 768px) {
+            header h1 { font-size: 2.5rem; }
+            header p { font-size: 1.1rem; }
+            .container { margin-top: 30px; padding: 25px; }
+            h2 { font-size: 1.8rem; }
+            h3 { font-size: 1.4rem; }
+            .card { padding: 25px; }
+            .votes { font-size: 2rem; }
+            .percentage { font-size: 1.1rem; }
+        }
+
+        @media (max-width: 480px) {
+            header h1 { font-size: 2rem; }
+            header p { font-size: 1rem; }
+            .container { padding: 15px; }
+            h2 { font-size: 1.6rem; }
+            h3 { font-size: 1.2rem; }
+            .card { padding: 20px; }
+            .votes { font-size: 1.8rem; }
+            .percentage { font-size: 1rem; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>2020 第 15 任總統副總統選舉</h1>
+    <p>深度回顧與歷史背景分析 · 台灣民主的關鍵時刻</p>
+</header>
+
+<div class="container">
+    <section>
+        <h2>選舉背景與時空</h2>
+        <p>2020年台灣總統大選，在國內外情勢複雜多變的背景下進行，不僅是台灣民主制度的體現，更是對未來發展方向的一次重要抉擇。</p>
+        
+        <h3>國內政治格局</h3>
+        <p>時任總統蔡英文在執政初期雖面臨年金改革、一例一休等爭議，但在後期逐漸穩固支持。中國國民黨則在 2018 年九合一選舉中大獲全勝，為 2020 大選注入了強力動能。</p>
+        
+        <h3>國際情勢影響</h3>
+        <ul>
+            <li>**美中貿易戰：** 全球經濟不確定性升高，台灣在全球供應鏈中的角色備受關注。</li>
+            <li>**香港反送中運動：** 「一國兩制」在香港的實踐引發台灣社會高度警惕，成為影響選民投票意向的關鍵因素之一。</li>
+            <li>**地緣政治：** 台灣夾在中美之間，兩岸關係與國家安全議題始終是選戰主軸。</li>
+        </ul>
+        
+        <p>
+    </section>
+    
+    <section>
+        <h2>主要候選人與其主張</h2>
+        <p>本次選舉主要有三組候選人角逐，各自代表了不同的政治路線與願景。</p>
+        
+        <h3>蔡英文 (民主進步黨)</h3>
+        <p>尋求連任的蔡英文總統，主打「抗中保台」與捍衛台灣主權，並強調執政期間的經濟成果與社會改革。其論述明確將台灣與中國的距離拉開，獲得年輕世代與本土意識選民的高度支持。</p>
+        <p>
+        <h3>韓國瑜 (中國國民黨)</h3>
+        <p>以「庶民」形象異軍突起的韓國瑜，在 2018 年高雄市長選舉中聲勢達到高峰。他的競選主軸著重在拼經濟、改善民生，並提出「台灣安全、人民有錢」的口號。然而，其風格鮮明的言行也引發不少爭議。</p>
+        <p>
+        <h3>宋楚瑜 (親民黨)</h3>
+        <p>資深政治人物宋楚瑜第五度參選總統，提出中間路線，強調專業治理與超脫藍綠的改革理念，試圖爭取不滿藍綠惡鬥的選民支持。</p>
+        <p>
+    </section>
+
+    <section>
+        <h2>選舉結果概覽</h2>
+        <p>本次選舉投票率為 <strong>74.90%</strong>，創下自2008年以來的新高。選舉結果由現任總統蔡英文成功連任，並寫下多項紀錄。</p>
+        
+        <div class="results-grid">
+            <div class="card dpp">
+                <h3>3. 蔡英文 / 賴清德</h3>
+                <div class="votes">8,170,231 票</div>
+                <div class="percentage">得票率 57.13%</div>
+                <div class="party-name">民主進步黨 · 勝選</div>
+            </div>
+            
+            <div class="card kmt">
+                <h3>2. 韓國瑜 / 張善政</h3>
+                <div class="votes">5,522,119 票</div>
+                <div class="percentage">得票率 38.61%</div>
+                <div class="party-name">中國國民黨</div>
+            </div>
+            
+            <div class="card pfp">
+                <h3>1. 宋楚瑜 / 余湘</h3>
+                <div class="votes">608,590 票</div>
+                <div class="percentage">得票率 4.26%</div>
+                <div class="party-name">親民黨</div>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>選後影響與分析</h2>
+        <p>2020 大選結果對台灣政治產生了深遠影響，鞏固了民進黨的執政地位，並重新形塑了國民黨的挑戰。</p>
+        
+        <ul>
+            <li><strong>兩岸關係：</strong> 蔡英文的連任被視為台灣民眾對「一國兩制」的明確拒絕，兩岸關係持續在「維持現狀」中尋求平衡。</li>
+            <li><strong>國際地位：</strong> 在國際社會上，台灣的民主價值與戰略地位更加凸顯，與美國等民主國家的關係持續深化。</li>
+            <li><strong>政黨板塊：</strong> 國民黨經歷挫敗後，面臨路線檢討與世代交替的壓力。新興政黨如台灣民眾黨的崛起，也預示著台灣政黨生態的多元化發展。</li>
+        </ul>
+        
+        <div class="info-box">
+            <h3>💡 青年參政</h3>
+            <p>2020 年大選中，年輕選民的投票率和對議題的關注度顯著提升，特別是在香港事件的影響下，許多青年將選票視為捍衛台灣民主自由的重要手段。</p>
+        </div>
+    </section>
+</div>
+
+<footer>
+    <p>資料來源：中央選舉委員會 (CEC) 及各大媒體報導 · 網頁範例生成於 2026年</p>
+    <p>&copy; 2020 台灣總統大選回顧</p>
+</footer>
+
+</body>
+</html>
